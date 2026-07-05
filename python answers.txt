@@ -1,0 +1,49 @@
+task "1"
+
+=pythn mn list aik trah ka array hota hn jis mn hum different items store kr skte hn 
+=programmers use list because they save our many time and and
+store different items and we can easily print a single file easily.
+=the list of family , memember in which childrens old young father, mother, boys ,girl, here family is like to variable .
+
+task "2" 
+
+ordered 
+
+TASK NUMBER"3"
+
+
+fruits=["apple","banana","mango","orange","grapes"]
+.=apple is index 0
+.=orange is index 3
+.=print grapes
+negative integers are print the items from last side or decending order
+
+
+
+
+
+task "4"
+
+
+append()  add the value in array in last 
+insert()    add the value in array an any number of array
+remove()    if we remove any list to use remove
+ pop()     remove the item  to use pop for item
+len()       len is used to count numbers of array
+
+
+
+
+task "5"   predict the output
+
+answer: ["red","yellow","green"]
+
+
+
+task "6"
+
+
+.jase k aik computer mn hum bohut se files and document rkhte hn jab humn joo chez chala ne ho 
+us ko search krte hn us ki trah bilkul python main bhi item print kena hkrna hoo too usi ka index deti hn and list main different items store hote hn
+song , files, folders, document , applications , movies , soo on
+.list bhi usi trah hoti hn sirf list mn s=all items store kiye jate hn.                
